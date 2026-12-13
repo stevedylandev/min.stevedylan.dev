@@ -35,15 +35,11 @@ body {
 
 a {
     color: #fff;
-    text-decoration: none;
-    background-image: linear-gradient(transparent, transparent 5px, #fff 5px, #fff);
-    background-size: 100% 6px;
-    background-position: bottom;
-    background-repeat: repeat-x;
+    text-decoration: underline;
 }
 
 a:hover {
-    background-image: linear-gradient(transparent, transparent 4px, #fff 4px, #fff);
+  text-decoration: underline !important;
 }
 
 ::selection {
@@ -80,7 +76,7 @@ a:hover {
     font-size: 20px;
     font-weight: 700;
     line-height: 1.2;
-    background: none;
+    text-decoration: none;
 }
 
 #title h1 svg {
@@ -97,7 +93,7 @@ a:hover {
 }
 
 #topnav a {
-    background: none;
+    text-decoration: none;
 }
 
 #topnav a:hover {
@@ -136,7 +132,7 @@ a:hover {
 .social a {
     display: inline-block;
     padding: 8px;
-    background: none;
+    text-decoration: none;
 }
 
 .social svg {
@@ -271,7 +267,7 @@ h4 {
 
 .project > a {
     display: block;
-    background: none;
+    text-decoration: none;
 }
 
 .project img {
@@ -300,6 +296,10 @@ h4 {
     color: #d4d4d8;
 }
 
+.project a {
+  text-decoration: none !important;
+}
+
 /* birds */
 #birds {
     display: grid;
@@ -312,7 +312,7 @@ a.bird {
     gap: 16px;
     padding: 12px 0;
     border-bottom: 1px solid #333;
-    background: none;
+    text-decoration: none;
 }
 
 .bird img,
@@ -377,7 +377,7 @@ a.bird {
     align-items: center;
     gap: 12px;
     padding: 4px 0;
-    background: none;
+    text-decoration: none;
 }
 
 .links svg {
@@ -514,7 +514,7 @@ a.bird {
 }
 
 .post-tags a {
-    background: none;
+    text-decoration: none;
 }
 
 .post-tags a::before {
@@ -547,7 +547,7 @@ a.bird {
 }
 
 .reply a {
-    background: none;
+    text-decoration: none;
 }
 
 #all_posts {
@@ -573,7 +573,6 @@ a.bird {
 #footer a {
     color: #d4d4d8;
     text-decoration: underline;
-    background: none;
 }
 
 #badges {
