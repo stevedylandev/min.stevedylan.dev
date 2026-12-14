@@ -1,16 +1,16 @@
 @font-face {
-    font-family: "Commit Mono";
-    src: url("CommitMono-400-Regular.otf") format("opentype");
-    font-weight: 400;
+    font-family: "Katagami Mono";
+    src: url("KatagamiMono-Variable.woff2") format("woff2");
+    font-weight: 100 700;
     font-style: normal;
     font-display: swap;
 }
 
 @font-face {
-    font-family: "Commit Mono";
-    src: url("CommitMono-700-Regular.otf") format("opentype");
-    font-weight: 700;
-    font-style: normal;
+    font-family: "Katagami Mono";
+    src: url("KatagamiMono-Italic-Variable.woff2") format("woff2");
+    font-weight: 100 700;
+    font-style: italic;
     font-display: swap;
 }
 
@@ -25,7 +25,7 @@ body {
     margin: 0 auto;
     padding: 64px 16px 0;
     max-width: 48rem;
-    font-family: "Commit Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-family: "Katagami Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", "Courier New", monospace;
     font-size: 14px;
     line-height: 1.5;
     color: #fff;
